@@ -38,7 +38,7 @@ Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 ### 📝 Writing & Talks
 
 - [Introducing Cross-Repository CI Relay: Scalable CI for PyTorch's Out-of-Tree Backends](https://pytorch.org/blog/introducing-cross-repository-ci-relay-scalable-ci-for-pytorchs-out-of-tree-backends/) — Official PyTorch Blog
-- [Scaling PyTorch's Compatibility Promise](talks.md#pytorch-conference-north-america-2026) — PyTorch Conference North America 2026
+- [Scaling PyTorch's Compatibility Promise](talks.md#pytorch-conference-north-america-2026) — PyTorch Conference North America 2026 · [Watch on YouTube 📺](https://www.youtube.com/watch?v=cEOFqw0W_sU)
 - [CRCR Design Work & Architecture Documentation](https://github.com/subinz1/CRCR)
 - [PyTorch CI HUD — CRCR View](https://hud.pytorch.org/crcr)
 

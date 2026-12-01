@@ -2,8 +2,8 @@
 
 ## PyTorch Conference North America 2026
 
-**Scaling PyTorch's Compatibility Promise: A Tiered Cross-Repository CI Relay
-for Out-of-Tree Backends**
+**Scaling PyTorch's Compatibility Promise: A Tiered Cross-Repository CI Relay for Out-of-Tree Backends**  
+*Presented by Subin George Malana & Jewel K M*
 
 This lightning talk presents CRCR, the system that forwards PyTorch change
 events to independently maintained backend CI and brings compatibility results
@@ -17,6 +17,8 @@ later during a release or manual bisection.
 
 Related material:
 
-- [CRCR design mockups and operator docs](https://github.com/subinz1/CRCR)
-- [PyTorch CI HUD CRCR view](https://hud.pytorch.org/crcr)
-- [PyTorch blog: Introducing Cross-Repository CI Relay](https://pytorch.org/blog/introducing-cross-repository-ci-relay-scalable-ci-for-pytorchs-out-of-tree-backends/)
+- [📺 Watch the Lightning Talk Recording on YouTube](https://www.youtube.com/watch?v=cEOFqw0W_sU)
+- [PyTorch Blog: Introducing Cross-Repository CI Relay](https://pytorch.org/blog/introducing-cross-repository-ci-relay-scalable-ci-for-pytorchs-out-of-tree-backends/)
+- [PyTorch CI HUD CRCR View](https://hud.pytorch.org/crcr)
+- [CRCR Design Mockups and Operator Docs](https://github.com/subinz1/CRCR)
+
