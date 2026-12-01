@@ -20,7 +20,6 @@ Explore my personal [Portfolio](https://subinz1.github.io/portfolio/) · read my
 - **[Cross-Repository CI Relay (CRCR)](https://github.com/pytorch/test-infra)** — Designed and built the relay system that connects upstream PyTorch change events to downstream CI across hardware partners (ROCm, RHEL, Intel, Arm). Built the OIDC Callback Lambda, state machine, ClickHouse analytics, and the [PyTorch CI HUD CRCR views](https://hud.pytorch.org/crcr). Co-authored [RFC-0050](https://github.com/pytorch/rfcs/blob/master/RFC-0050-Cross-Repository-CI-Relay-for-PyTorch-Out-of-Tree-Backends.md), [RFC-0054](https://github.com/pytorch/rfcs/blob/master/RFC-0054-HUD-Integration-for-Out-of-Tree-CI-Results.md), and [RFC-0056](https://github.com/pytorch/rfcs/pull/98). **261+ PRs** in `pytorch/test-infra`.
 - **PyTorch Core Contributions** — Core compiler, distributed, and operator improvements across `torch.nn`, `torch.distributed`, and test infrastructure. Fixed softplus numerical instability, convolution overflow checks, and out-of-tree backend registration. **129+ PRs** in `pytorch/pytorch`.
 - **[RHEL CI & Hermetic Builds](https://github.com/TorchedHat/pytorch-redhat-ci)** — Downstream pipeline building and testing PyTorch nightly in RHEL 9 containers for CPU and CUDA with delta-based test determination (AST call-graph analysis) and zero-network reproducible Linux wheel compilation.
-- **[vLLM & Inference Serving](https://github.com/subinz1/vllm-reference-guide)** — Research and production guides on high-throughput LLM serving, PagedAttention, continuous iteration batching, and KV cache memory economics.
 
 ---
 
@@ -38,20 +37,19 @@ Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 
 ### 📝 Writing & Talks
 
-- [Inference Serving is an Operational Contract (vLLM & KV Cache)](https://subinz1.github.io/field-notes/vllm-production-serving/) — Technical Field Note
 - [Introducing Cross-Repository CI Relay: Scalable CI for PyTorch's Out-of-Tree Backends](https://pytorch.org/blog/introducing-cross-repository-ci-relay-scalable-ci-for-pytorchs-out-of-tree-backends/) — Official PyTorch Blog
 - [Scaling PyTorch's Compatibility Promise](talks.md#pytorch-conference-north-america-2026) — PyTorch Conference North America 2026
-- [Hermetic PyTorch Builds on RHEL](https://subinz1.github.io/field-notes/hermetic-pytorch-builds/) — Technical Field Note
-- [CI Chain of Custody & SLSA Provenance](https://subinz1.github.io/field-notes/ci-chain-of-custody/) — Technical Field Note
-- [Browse all 9 Technical Field Notes →](https://subinz1.github.io/field-notes/)
+- [CRCR Design Work & Architecture Documentation](https://github.com/subinz1/CRCR)
+- [PyTorch CI HUD — CRCR View](https://hud.pytorch.org/crcr)
 
 ---
 
 ### ⚡ Tech Stack
 
-`Python` `C++` `PyTorch` `vLLM` `CUDA / ROCm` `TypeScript` `React/Next.js` `ClickHouse` `AWS Lambda` `DynamoDB` `Docker / Podman` `GitHub Actions` `Terraform`
+`Python` `C++` `PyTorch` `CUDA / ROCm` `TypeScript` `React/Next.js` `ClickHouse` `AWS Lambda` `DynamoDB` `Docker / Podman` `GitHub Actions` `Terraform`
 
 ---
 
-<sub>Open to collaborating on PyTorch, ML infra, GPU serving, and open-source systems. Visit my portfolio at [subinz1.github.io](https://subinz1.github.io/portfolio/).</sub>
+<sub>Open to collaborating on PyTorch, ML infra, and open-source systems. Visit my portfolio at [subinz1.github.io](https://subinz1.github.io/portfolio/).</sub>
+
 
