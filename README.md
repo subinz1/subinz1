@@ -31,6 +31,7 @@ Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 | Skill | Repository | Purpose | Quick Install |
 |---|---|---|---|
 | 🔒 **TokenLock** | [subinz1/tokenlock-skill](https://github.com/subinz1/tokenlock-skill) | Stops AI agents from hallucinating arbitrary Tailwind brackets (`p-[13px]`) and hardcoded hex colors by enforcing design tokens. Includes `--fix` auto-healing. | `npx skills add subinz1/tokenlock-skill` |
+| 🛡️ **StateGuard** | [subinz1/stateguard-skill](https://github.com/subinz1/stateguard-skill) | Enforces loading skeletons, empty state fallbacks, error boundaries, and WCAG accessibility in AI-generated frontend code. Eliminates "happy-path only" slop. | `npx skills add subinz1/stateguard-skill` |
 | 🩺 **DiffDoctor** | [subinz1/diffdoctor-skill](https://github.com/subinz1/diffdoctor-skill) | Triage physician for git diffs auditing for the 6 AI review traps: Test Theater, swallowed errors, leaked secrets, and scope creep. | `npx skills add subinz1/diffdoctor-skill` |
 | 🔭 **CodeScout** | [subinz1/codescout-skill](https://github.com/subinz1/codescout-skill) | Semantic codebase utility indexer enforcing "Scout First, Code Second" to eliminate code duplication across repositories. | `npx skills add subinz1/codescout-skill` |
 
