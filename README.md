@@ -34,6 +34,7 @@ Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 | 🛡️ **StateGuard** | [subinz1/stateguard-skill](https://github.com/subinz1/stateguard-skill) | Enforces loading skeletons, empty state fallbacks, error boundaries, and WCAG accessibility in AI-generated frontend code. Eliminates "happy-path only" slop. | `npx skills add subinz1/stateguard-skill` |
 | 🩺 **DiffDoctor** | [subinz1/diffdoctor-skill](https://github.com/subinz1/diffdoctor-skill) | Triage physician for git diffs auditing for the 6 AI review traps: Test Theater, swallowed errors, leaked secrets, and scope creep. | `npx skills add subinz1/diffdoctor-skill` |
 | 🔭 **CodeScout** | [subinz1/codescout-skill](https://github.com/subinz1/codescout-skill) | Semantic codebase utility indexer enforcing "Scout First, Code Second" to eliminate code duplication across repositories. | `npx skills add subinz1/codescout-skill` |
+| 📦 **PackGuard** | [subinz1/packguard-skill](https://github.com/subinz1/packguard-skill) | Pre-flight package hallucination and slopsquatting registry verifier for npm & PyPI in AI coding agents. | `npx skills add subinz1/packguard-skill` |
 
 ---
 
