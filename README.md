@@ -24,13 +24,12 @@ Explore my personal [Portfolio](https://subinz1.github.io/portfolio/) · read my
 
 ---
 
-### 🛠️ Open-Source AI Agent Skills & Developer Tooling
+### 🛠️ Open-Source AI Agent Skills (`SKILL.md`)
 
 Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 
-| Tool / Skill | Repository | Purpose | Quick Install |
+| Skill | Repository | Purpose | Quick Install |
 |---|---|---|---|
-| 🌐 **Web AI Bridge** | [subinz1/web-ai-bridge](https://github.com/subinz1/web-ai-bridge) | Universal bi-directional IDE bridge connecting VS Code & Cursor directly to flat-rate Web AI sessions (Gemini, Claude, ChatGPT) with 1M codebase packing and real-time streaming. | `./scripts/install.sh` |
 | 🔒 **TokenLock** | [subinz1/tokenlock-skill](https://github.com/subinz1/tokenlock-skill) | Stops AI agents from hallucinating arbitrary Tailwind brackets (`p-[13px]`) and hardcoded hex colors by enforcing design tokens. Includes `--fix` auto-healing. | `npx skills add subinz1/tokenlock-skill` |
 | 🛡️ **StateGuard** | [subinz1/stateguard-skill](https://github.com/subinz1/stateguard-skill) | Enforces loading skeletons, empty state fallbacks, error boundaries, and WCAG accessibility in AI-generated frontend code. Eliminates "happy-path only" slop. | `npx skills add subinz1/stateguard-skill` |
 | 🩺 **DiffDoctor** | [subinz1/diffdoctor-skill](https://github.com/subinz1/diffdoctor-skill) | Triage physician for git diffs auditing for the 6 AI review traps: Test Theater, swallowed errors, leaked secrets, and scope creep. | `npx skills add subinz1/diffdoctor-skill` |
