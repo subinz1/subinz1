@@ -17,19 +17,20 @@ Explore my personal [Portfolio](https://subinz1.github.io/portfolio/) · read my
 
 ### 🚀 Key Engineering Focus
 
-- **[Cross-Repository CI Relay (CRCR)](https://github.com/pytorch/test-infra)** — Designed and built the relay system that connects upstream PyTorch change events to downstream CI across hardware partners (ROCm, RHEL, Intel, Arm). Built the OIDC Callback Lambda, state machine, ClickHouse analytics, and operational verification pipeline. Co-authored [RFC-0050](https://github.com/pytorch/rfcs/blob/master/RFC-0050-Cross-Repository-CI-Relay-for-PyTorch-Out-of-Tree-Backends.md), [RFC-0054](https://github.com/pytorch/rfcs/blob/master/RFC-0054-HUD-Integration-for-Out-of-Tree-CI-Results.md), and [RFC-0056](https://github.com/pytorch/rfcs/pull/98). **80+ authored PRs** (82 merged) in `pytorch/test-infra`.
-- **PyTorch Contributions** — Compiler, distributed, and operator improvements across `torch.nn`, `torch.distributed`, and test infrastructure. Fixed softplus numerical instability, convolution overflow checks, and out-of-tree backend registration. **49 authored PRs** in `pytorch/pytorch`.
+- **[Cross-Repository CI Relay (CRCR)](https://github.com/pytorch/test-infra)** — Designed and built the relay system that connects upstream PyTorch change events to downstream CI across hardware partners (ROCm, RHEL, Intel, Arm). Built the OIDC Callback Lambda, state machine, ClickHouse analytics, and operational verification pipeline. Co-authored [RFC-0050](https://github.com/pytorch/rfcs/blob/master/RFC-0050-Cross-Repository-CI-Relay-for-PyTorch-Out-of-Tree-Backends.md), [RFC-0054](https://github.com/pytorch/rfcs/blob/master/RFC-0054-HUD-Integration-for-Out-of-Tree-CI-Results.md), and [RFC-0056](https://github.com/pytorch/rfcs/pull/98). **90+ authored PRs** (83 merged) in `pytorch/test-infra`.
+- **PyTorch Contributions** — Compiler, distributed, and operator improvements across `torch.nn`, `torch.distributed`, and test infrastructure. Fixed softplus numerical instability, convolution overflow checks, and out-of-tree backend registration. **49 authored PRs** in `pytorch/pytorch`. Totaling **140+ authored PRs** across the PyTorch ecosystem.
 - **[vLLM Contributions](https://github.com/vllm-project/vllm)** — Contributed to vLLM's serving frontend and multimodal configuration pipelines.
 - **[RHEL CI & Hermetic Builds](https://github.com/TorchedHat/pytorch-redhat-ci)** — Downstream pipeline building and testing PyTorch nightly in RHEL 9 containers for CPU and CUDA with delta-based test determination (AST call-graph analysis) and zero-network reproducible Linux wheel compilation.
 
 ---
 
-### 🛠️ Open-Source AI Agent Skills (`SKILL.md`)
+### 🛠️ Open-Source AI Agent Skills & Developer Tooling
 
 Open-standard capabilities for Claude Code, Cursor, Codex CLI, and Cline:
 
-| Skill | Repository | Purpose | Quick Install |
+| Tool / Skill | Repository | Purpose | Quick Install |
 |---|---|---|---|
+| 🌐 **Web AI Bridge** | [subinz1/web-ai-bridge](https://github.com/subinz1/web-ai-bridge) | Universal bi-directional IDE bridge connecting VS Code & Cursor directly to flat-rate Web AI sessions (Gemini, Claude, ChatGPT) with 1M codebase packing and real-time streaming. | `./scripts/install.sh` |
 | 🔒 **TokenLock** | [subinz1/tokenlock-skill](https://github.com/subinz1/tokenlock-skill) | Stops AI agents from hallucinating arbitrary Tailwind brackets (`p-[13px]`) and hardcoded hex colors by enforcing design tokens. Includes `--fix` auto-healing. | `npx skills add subinz1/tokenlock-skill` |
 | 🛡️ **StateGuard** | [subinz1/stateguard-skill](https://github.com/subinz1/stateguard-skill) | Enforces loading skeletons, empty state fallbacks, error boundaries, and WCAG accessibility in AI-generated frontend code. Eliminates "happy-path only" slop. | `npx skills add subinz1/stateguard-skill` |
 | 🩺 **DiffDoctor** | [subinz1/diffdoctor-skill](https://github.com/subinz1/diffdoctor-skill) | Triage physician for git diffs auditing for the 6 AI review traps: Test Theater, swallowed errors, leaked secrets, and scope creep. | `npx skills add subinz1/diffdoctor-skill` |
