@@ -8,6 +8,8 @@
 | TokenLock Agent Skill | Static linter & auto-healer stopping AI design token drift and arbitrary Tailwind brackets | [repository](https://github.com/subinz1/tokenlock-skill) |
 | DiffDoctor Agent Skill | Pre-review triage physician for git diffs auditing for the 6 classic AI code traps | [repository](https://github.com/subinz1/diffdoctor-skill) |
 | CodeScout Agent Skill | Multi-language semantic codebase utility indexer preventing duplicate helper functions | [repository](https://github.com/subinz1/codescout-skill) |
+| StateGuard Agent Skill | UI state & accessibility linter enforcing empty, loading, error, and WCAG states in AI frontend code | [repository](https://github.com/subinz1/stateguard-skill) |
+| PackGuard Agent Skill *(Planned)* | Pre-flight package hallucination and slopsquatting registry verifier for npm & PyPI | *Roadmap* |
 
 Each project emphasizes an operational property in addition to implementation:
 correctness, diagnosability, and a clear path from a failing signal to its
